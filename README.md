@@ -1,1 +1,2 @@
-# level-1-player
+# Level 1 Player
+Hyeonsung pensait que sa vie changerait le jour où il deviendrait enfin un joueur, quelqu'un avec des capacités hors du commun et capable de combattre les démons... c'était avant de comprendre que sa barre d'expérience manquait à sa fenêtre de statut ! Y aurait-il un bug ? Et pourquoi vieillit-il quand il utilise son argent ? ne me dîtes pas que... Son expérience serait l'argent ?! Cet éternel niveau 1 pourra-t-il devenir riche, rester jeune, et surtout... combattre des monstres toujours plus puissants ?
